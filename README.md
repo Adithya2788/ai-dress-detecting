@@ -23,7 +23,6 @@ This site is used to judge your outfit of the day, we don't want to go out looki
 ### The Solution (that nobody asked for)
 Nobody wanted a website, no one actually takes their phone go to google and search for our website while they are busy heading out. So actually this website is pointless.
 
-## Project Link : https://fms848656-art.github.io/useless-project-AI-dress-detecting/
 
 ## Technical Details
 ### Technologies/Components Used
